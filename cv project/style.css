@@ -1,0 +1,36 @@
+.center {
+    display: flex;      /* use flex layout */
+    gap: 0;             /* no space between columns */
+}
+
+.left {
+    background-color: #5a5a83;
+    height: 1030px;
+    padding: 20px;
+    flex: 1;  
+    padding-top: 30px;        /* smaller portion */
+}
+
+.right {
+    background-color: white;
+    height: 800px;
+    padding: 20px;
+    flex: 3;            /* bigger portion */
+}
+#passport{
+    border-radius: 100px;
+}
+
+.h1 {
+    color: #0e0d0d;
+}
+
+.pro {
+    font-weight: bold;
+}
+div img h1 p{
+    text-shadow: gray;
+}
+.li{
+    list-style-type: none;
+}
